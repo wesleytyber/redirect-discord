@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://discord.com/invite/JSH4GFw5Ya",
+      "permanent": true
+    }
+  ]
+}
